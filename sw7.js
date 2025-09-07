@@ -1,4 +1,4 @@
-const CACHE_NAME = 'music-player-cache-v13';
+const CACHE_NAME = 'music-player-cache-v14';
 const urlsToCache = [
 
   "https://nextjs-boilerplate-i6pd.vercel.app/Русская душа - Богеме Ивлеевой (5).mp3",
@@ -264,10 +264,10 @@ self.addEventListener('install', (event) => {
       
 
       await cache.addAll([
-        "/PLEASE/izbran.html",
-        "/PLEASE/index.html",
-        "/PLEASE/cash.html",
-        "/PLEASE/script.js",
+        "/ple/izbran.html",
+        "/ple/index.html",
+        "/ple/cash.html",
+        "/ple/script.js",
       ]);
       
 
